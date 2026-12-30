@@ -1,8 +1,45 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="宠物用品海外采购商情报工作台"><title>Pet Buyer Intel</title><link rel="stylesheet" href="styles.css"></head>
-<body><header><a class="brand" href="./">🐾 Pet Buyer Intel</a><span>测试版 · MVP</span></header>
-<main><section class="hero"><p class="eyebrow">面向中国宠物用品供应商</p><h1>找到值得联系的<br><em>海外宠物用品买家</em></h1><p>整理公开企业线索、采购方向与来源入口，帮助外贸团队筛选潜在客户。</p><a class="cta" href="#workspace">开始整理线索 →</a></section>
-<section class="panel" id="workspace"><div class="heading"><div><small>BUYER WORKSPACE</small><h2>采购商线索工作台</h2></div><span id="count">0 条线索</span></div>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="为中国宠物用品工厂整理美国潜在采购商公开商业线索与开发情报。">
+<title>Pet Buyer Intel｜美国宠物用品采购商情报</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><a class="brand" href="./">🐾 Pet Buyer Intel</a><span>采购商情报服务 · 试运营</span></header>
+<main>
+<section class="hero">
+<p class="eyebrow">面向中国宠物用品工厂 / 外贸团队</p>
+<h1>别再盲目找客户。<br><em>先锁定值得开发的美国买家。</em></h1>
+<p>围绕宠物玩具、牵引用品、宠物窝垫及日常用品，整理美国潜在采购企业的公开资料、官网入口、产品方向和开发切入点。</p>
+<a class="cta" href="#plans">查看试运营产品与价格 →</a>
+</section>
+<section class="panel" id="plans">
+<div class="heading"><div><small>STARTER OFFERS</small><h2>试运营服务</h2></div><span>先小额验证</span></div>
+<div class="table-wrap"><table><thead><tr><th>产品</th><th>交付内容</th><th>试运营价</th></tr></thead><tbody>
+<tr><td><b>样本体验报告</b></td><td>5家潜在买家；官网、主营方向、公开联系入口及来源链接</td><td>¥29</td></tr>
+<tr><td><b>基础开发名单</b></td><td>20家候选企业；按品类整理，附公开来源与初步匹配说明</td><td>¥199</td></tr>
+<tr><td><b>定制开发情报</b></td><td>按工厂产品方向定制筛选，提供企业资料、开发优先级和联系切入点</td><td>¥499起</td></tr>
+</tbody></table></div>
+<p class="note">说明：以上为试运营测试报价，不代表已获得买家采购意向。交付前会核对公开来源；不出售私人数据，不保证客户回复、订单或成交。</p>
+</section>
+<section class="panel">
+<div class="heading"><div><small>WHAT YOU GET</small><h2>每条线索重点整理</h2></div></div>
+<ul class="features">
+<li><b>企业身份</b>：公司名称、官网及所在国家/地区</li>
+<li><b>产品匹配</b>：公开展示的宠物用品品类与工厂产品的匹配点</li>
+<li><b>开发入口</b>：官网公开的联系页面、采购/批发入口</li>
+<li><b>证据来源</b>：可回查的公开网页链接与核实日期</li>
+</ul>
+</section>
+<section class="panel" id="workspace">
+<div class="heading"><div><small>BUYER WORKSPACE</small><h2>采购商线索工作台</h2></div><span id="count">0 条线索</span></div>
 <form id="lead-form"><label>企业名称<input id="company" required placeholder="Company name"></label><label>国家/地区<input id="country" required placeholder="United States"></label><label>采购方向<input id="category" placeholder="宠物玩具、牵引用品等"></label><label>公开来源链接<input id="source" type="url" placeholder="https://..."></label><button>添加线索</button></form>
-<div class="table-wrap"><table><thead><tr><th>企业</th><th>国家/地区</th><th>采购方向</th><th>来源</th><th></th></tr></thead><tbody id="leads"><tr><td colspan="5" class="empty">暂无线索，请添加已核实的公开企业信息。</td></tr></tbody></table></div><button id="export" class="secondary">导出 CSV</button></section>
-<aside><b>产品验证阶段</b><p>当前是可操作原型，不连接实时企业数据库，也不会自动验证采购需求。正式销售前，请逐条核实企业与来源信息。</p></aside></main><footer>Pet Buyer Intel · 公开商业信息整理工具</footer><script src="app.js"></script></body></html>
+<div class="table-wrap"><table><thead><tr><th>企业</th><th>国家/地区</th><th>采购方向</th><th>来源</th><th></th></tr></thead><tbody id="leads"><tr><td colspan="5" class="empty">暂无线索，请添加已核实的公开企业信息。</td></tr></tbody></table></div>
+<button id="export" class="secondary">导出 CSV</button>
+</section>
+<aside><b>服务边界</b><p>我们整理的是公开商业信息与候选开发线索，不代表企业正在采购或愿意合作。当前工作台为原型，线索保存在当前浏览器中；刷新页面可能丢失，暂不支持多人共享或在线同步。</p></aside>
+</main>
+<footer>Pet Buyer Intel · 美国宠物用品采购商公开情报整理</footer>
+<script src="app.js"></script>
+</body></html>
